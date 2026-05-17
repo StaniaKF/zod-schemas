@@ -1,0 +1,19 @@
+# Deno cache
+.deno/
+
+# Editor directories and files
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Kiro spec files (development only)
+.kiro/
+
+# Lock file (Deno generates this on first run)
+deno.lock

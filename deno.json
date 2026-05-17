@@ -1,0 +1,20 @@
+{
+  "imports": {
+    "zod": "npm:zod@^4.0.0"
+  },
+  "tasks": {
+    "example:introduction": "deno run examples/01-introduction.ts",
+    "example:basics": "deno run examples/02-basics.ts",
+    "example:api": "deno run examples/03-api.ts",
+    "example:error-customization": "deno run examples/04-error-customization.ts",
+    "example:error-formatting": "deno run examples/05-error-formatting.ts",
+    "example:metadata": "deno run examples/06-metadata.ts",
+    "example:json-schema": "deno run examples/07-json-schema.ts",
+    "example:codecs": "deno run examples/08-codecs.ts",
+    "examples": "deno run examples/01-introduction.ts && deno run examples/02-basics.ts && deno run examples/03-api.ts && deno run examples/04-error-customization.ts && deno run examples/05-error-formatting.ts && deno run examples/06-metadata.ts && deno run examples/07-json-schema.ts && deno run examples/08-codecs.ts",
+    "verify": "deno run examples/01-introduction.ts"
+  },
+  "compilerOptions": {
+    "strict": true
+  }
+}
