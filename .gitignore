@@ -17,3 +17,5 @@ Thumbs.db
 
 # Lock file (Deno generates this on first run)
 deno.lock
+teaching_assistant/.env
+teaching_assistant/uv.lock
